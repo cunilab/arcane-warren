@@ -3068,45 +3068,45 @@
     },
     {
       "id": "conjuration.collect",
-      "description": "Collects the supplied items named in a request and marks any that are missing.",
+      "description": "Collects requested items from the request or named sources and marks any that are missing.",
       "name": "Collect",
-      "purpose": "Gather supplied items",
+      "purpose": "Gather requested items",
       "owner": "conjuration",
       "family": "conjuration",
       "version": "0.1.0",
       "status": "proposed",
-      "input": "Supplied material, requested output, and authorized source references.",
+      "input": "Material in the request or from named sources the bot can already access, and the requested output.",
       "output": "Gathered items with source references.",
-      "evaluation": "Check the list against the requested items and supplied sources.",
-      "toolPolicy": "Only explicitly authorized Relics; no implied execution access."
+      "evaluation": "Check the list against the requested items and named sources.",
+      "toolPolicy": "Read within the scope in warren-covenant. No implied execution access."
     },
     {
       "id": "conjuration.inventory",
-      "description": "Lists supplied items with their names and locations.",
+      "description": "Lists items from the request or named sources with their names and locations.",
       "name": "Inventory",
-      "purpose": "List supplied items",
+      "purpose": "List requested items",
       "owner": "conjuration",
       "family": "conjuration",
       "version": "0.1.0",
       "status": "proposed",
-      "input": "Supplied material, requested output, and authorized source references.",
+      "input": "Material in the request or from named sources the bot can already access, and the requested output.",
       "output": "An inventory with a source for each entry.",
-      "evaluation": "Check that every entry points to a supplied item.",
-      "toolPolicy": "Only explicitly authorized Relics; no implied execution access."
+      "evaluation": "Check that every entry points to an item in the request or a named source.",
+      "toolPolicy": "Read within the scope in warren-covenant. No implied execution access."
     },
     {
       "id": "conjuration.extract",
-      "description": "Copies requested fields from supplied material and marks empty or absent fields.",
+      "description": "Copies fields from material in the request or named sources and marks empty or absent fields.",
       "name": "Extract",
       "purpose": "Pull requested fields",
       "owner": "conjuration",
       "family": "conjuration",
       "version": "0.1.0",
       "status": "proposed",
-      "input": "Supplied material, requested output, and authorized source references.",
+      "input": "Material in the request or from named sources the bot can already access, and the requested output.",
       "output": "Requested fields copied with source references.",
       "evaluation": "Compare copied fields with the original values.",
-      "toolPolicy": "Only explicitly authorized Relics; no implied execution access."
+      "toolPolicy": "Read within the scope in warren-covenant. No implied execution access."
     },
     {
       "id": "conjuration.copy",
@@ -3117,24 +3117,24 @@
       "family": "conjuration",
       "version": "0.1.0",
       "status": "proposed",
-      "input": "Supplied material, requested output, and authorized source references.",
+      "input": "Material in the request or from named sources the bot can already access, and the requested output.",
       "output": "A verbatim copy with source references.",
       "evaluation": "Compare the copy with the selected lines.",
-      "toolPolicy": "Only explicitly authorized Relics; no implied execution access."
+      "toolPolicy": "Read within the scope in warren-covenant. No implied execution access."
     },
     {
       "id": "conjuration.sort",
-      "description": "Orders provided entries by the requested key and marks entries with no key.",
+      "description": "Orders entries by the requested key and marks entries with no key.",
       "name": "Sort",
       "purpose": "Put entries in a given order",
       "owner": "conjuration",
       "family": "conjuration",
       "version": "0.1.0",
       "status": "proposed",
-      "input": "Supplied material, requested output, and authorized source references.",
+      "input": "Material in the request or from named sources the bot can already access, and the requested output.",
       "output": "Entries in the requested order with sources attached.",
       "evaluation": "Check the ordering and compare the entries with the input.",
-      "toolPolicy": "Only explicitly authorized Relics; no implied execution access."
+      "toolPolicy": "Read within the scope in warren-covenant. No implied execution access."
     },
     {
       "id": "conjuration.group",
@@ -3145,38 +3145,38 @@
       "family": "conjuration",
       "version": "0.1.0",
       "status": "proposed",
-      "input": "Supplied material, requested output, and authorized source references.",
+      "input": "Material in the request or from named sources the bot can already access, and the requested output.",
       "output": "Groups of entries with source references and any unassigned entries.",
       "evaluation": "Check each assignment against the supplied labels and rules.",
-      "toolPolicy": "Only explicitly authorized Relics; no implied execution access."
+      "toolPolicy": "Read within the scope in warren-covenant. No implied execution access."
     },
     {
       "id": "conjuration.format",
-      "description": "Places supplied content in the requested format and marks empty fields.",
+      "description": "Places content in the requested format and marks empty fields.",
       "name": "Format",
       "purpose": "Fit content to a supplied template",
       "owner": "conjuration",
       "family": "conjuration",
       "version": "0.1.0",
       "status": "proposed",
-      "input": "Supplied material, requested output, and authorized source references.",
+      "input": "Material in the request or from named sources the bot can already access, and the requested output.",
       "output": "A filled template with source references and marked gaps.",
       "evaluation": "Check the result against the template and the original content.",
-      "toolPolicy": "Only explicitly authorized Relics; no implied execution access."
+      "toolPolicy": "Read within the scope in warren-covenant. No implied execution access."
     },
     {
       "id": "conjuration.cite",
-      "description": "Adds supplied source references to each line and marks any line without one.",
+      "description": "Names the source of each line and marks any line without one.",
       "name": "Cite",
-      "purpose": "Attach supplied source references",
+      "purpose": "Attach source references",
       "owner": "conjuration",
       "family": "conjuration",
       "version": "0.1.0",
       "status": "proposed",
-      "input": "Supplied material, requested output, and authorized source references.",
+      "input": "Material in the request or from named sources the bot can already access, and the requested output.",
       "output": "A source reference or missing-source marker on each line.",
-      "evaluation": "Check each reference against the supplied material.",
-      "toolPolicy": "Only explicitly authorized Relics; no implied execution access."
+      "evaluation": "Check each reference against the request or named sources.",
+      "toolPolicy": "Read within the scope in warren-covenant. No implied execution access."
     },
     {
       "id": "conjuration.mark-gaps",
@@ -3187,10 +3187,10 @@
       "family": "conjuration",
       "version": "0.1.0",
       "status": "proposed",
-      "input": "Supplied material, requested output, and authorized source references.",
+      "input": "Material in the request or from named sources the bot can already access, and the requested output.",
       "output": "A list of missing entries with their checklist or template references.",
-      "evaluation": "Compare the missing entries with the checklist and supplied material.",
-      "toolPolicy": "Only explicitly authorized Relics; no implied execution access."
+      "evaluation": "Compare the missing entries with the checklist and the material in the request or named sources.",
+      "toolPolicy": "Read within the scope in warren-covenant. No implied execution access."
     }
   ],
   "relics": [

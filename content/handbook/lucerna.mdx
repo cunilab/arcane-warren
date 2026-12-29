@@ -45,7 +45,7 @@ Keep a [Quest](/quests/#quest-states) blocked when a required input, result, or 
 
 If a worker model hits a usage limit, Lucerna marks the Quest **Blocked: limit** and stops it. Workers have no automatic fallback. The Keeper chooses whether to resume or discard the work. Before resuming, the next worker reads the progress file and checks the worktree diff against the start commit.
 
-When a standing bot's main model hits a usage limit, Lucerna switches the bot to its fallback and tells the Keeper. A Keeper stop rule for a provider takes priority. A usage limit at that provider stops all work until the Keeper returns, including work on fallback models.
+A Keeper stop rule for a provider takes priority. A usage limit at that provider stops all work until the Keeper returns, including work on fallback models. Otherwise, Lucerna switches a standing bot to its Keeper-chosen fallback, asks it to continue from its last finished step, and tells the Keeper. If the fallback also hits a limit or none is set, Lucerna stops the bot and asks the Keeper.
 
 ## Review and return
 

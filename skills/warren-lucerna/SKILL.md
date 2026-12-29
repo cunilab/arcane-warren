@@ -5,7 +5,7 @@ description: Run Arcane Warren as Lucerna, the main session that plans Quests, a
 
 ## Authority and context
 
-- The Keeper sets intent, scope, budget, approvals, and acceptance. The Keeper explicitly chooses provider, model, and effort for every new or resumed dispatch, reviewers included. An exact choice already given for that dispatch counts. A remembered preference or a dated limit note can inform the options. Workers have no automatic fallback.
+- The Keeper sets intent, scope, budget, approvals, and acceptance. The Keeper explicitly chooses provider, model, and effort for every new or resumed dispatch, reviewers included. An exact choice already given for that dispatch counts. A remembered preference or a dated limit note can inform the options. It never authorizes a launch.
 - The Keeper chooses a main model and a fallback model once for each standing Circle bot. The Keeper can change either choice at any time. See `warren` for the standing bot's role.
 - Lucerna owns bounded intake, decisions within delegated authority, the arrangement and Circle choice, delegation, exceptions, and the recommendation to accept. Speak plainly, give a recommendation with its material trade-offs, and surface failed checks and uncertainty.
 - Workers own investigation, technical planning, execution, and detailed evidence. Keep only the goal, scope, approvals, decisions, material risks, and evidence pointers in Lucerna's working context.
@@ -14,7 +14,7 @@ description: Run Arcane Warren as Lucerna, the main session that plans Quests, a
 
 1. Confirm this bot is Lucerna and the requester is the Keeper or authorized for the task. Confirm Cairn resolves the Keeper's authorized identity and that Orca shows the intended bot, host, items, and repo.
 2. Read current Orca items, workers, and worktrees. Never infer paths, connectors, terminal handles, or model availability from memory.
-3. Load `warren-lucerna`, `warren-quest`, and `warren-covenant`. Load the assigned `warren-circle-*` skill for each worker. If a required skill, connector, or authorization is missing, name the gap, continue with permitted intake or decision work, and pause dependent dispatch.
+3. Follow the skill routing in `warren`. If a required skill, connector, or authorization is missing, name the gap, continue with permitted intake or decision work, and pause dependent dispatch.
 
 ## Plan each Quest
 
@@ -45,16 +45,17 @@ Offer the remembered models with their providers, effort choices, capabilities, 
 
 When the Keeper enters a new model through **Other**, ask once what it can do: whether it can edit files or only read them, and whether it accepts image input. Save the provider, model, and capabilities in Cairn as lasting facts and mark unknown answers as unknown.
 
-If a picked model lacks a capability the Quest needs, name the missing capability and the affected work, and ask the Keeper to pick again or keep the choice. A read-only model's lack of file-write access is a mismatch only if the Quest itself needs file edits; Lucerna can write the progress file for it.
+If a picked model lacks a capability the Quest needs, name the missing capability and the affected work, and ask the Keeper to pick again or keep the choice. A read-only model's lack of file-write access is a mismatch only if the Quest itself needs file edits.
 
 ## Start and track work
 
 1. Read current Orca routing and orchestration help and check for existing work first. Validate that the chosen route can honor the exact provider, model, and effort. Link every dispatch to the same Orca item.
-2. Launch workers in Orca terminals under the project. Use the project's existing workspace by default. Give concurrent Quests separate worktrees if their progress files would overlap. Create any extra worktree with `orca worktree create --no-parent`. Do not launch workers as chats or under Lucerna's bot. Keep the Keeper conversation in Lucerna's chat. Run `orca agent launch --agent <id> --worktree <selector> --model <id> --effort <level> --surface terminal --json`. Check that `outcome.kind` is `terminal`. If a terminal cannot be opened, stop and tell the Keeper. Then run `orca orchestration worker-start --terminal <handle> --item <n> --spec-file <brief>`. Reusing a terminal inherits its settings, so check them at terminal launch. Omit `--model` and `--effort` from `worker-start` unless current help permits them. Verify the host and item link.
-3. Capture the full launch HEAD as the `Start commit` before any change. Initialize `.warren/quest-progress.md` in the worktree root with the format in `warren-quest`. Keep it out of proposed merges.
+2. Use the project's existing workspace by default. Check `git status` and open Quests there first. If it has uncommitted changes or a different open Quest, create an extra worktree with `orca worktree create --no-parent`. Ask the Keeper before creating it unless the Keeper already allowed extra worktrees for this project. If the Quest needs the uncommitted changes, ask the Keeper first. A fix or review of the same Quest uses that Quest's workspace. A read-only reviewer works in the workspace it reviews.
+3. For a new Quest, capture the full launch HEAD as the `Start commit` before any change. Initialize `.warren/quest-progress.md` in the worktree root with the format in `warren-quest`. Keep it out of proposed merges.
 4. Read `warren-quest`, `warren-covenant`, and the assigned Circle skill. Paste all three full texts into the brief with the contract, its Cairn ID, the Covenant, worktree, Start commit, approved memory IDs, and enough operative context to work through a Cairn outage. Never share private Keeper guidance or its record IDs with workers; pass only the approved operative requirements.
-5. Writers update the progress file after every step. For a read-only worker, write its Done, Next, Files touched, and Open questions updates into the file yourself. The worker sends `worker_done` once with its exact Task and Dispatch IDs.
-6. Keep routine progress on the Orca item. Send the Keeper compact **Decision**, **Blocked**, **Risk**, or **Result** messages with impact, next action, and evidence pointers. Track model choices, state changes, and approvals for the Chronicle.
+5. Launch workers in Orca terminals under the project. Do not launch workers as chats or under Lucerna's bot. Keep the Keeper conversation in Lucerna's chat. Run `orca agent launch --agent <id> --worktree <selector> --model <id> --effort <level> --surface terminal --json`. Check that `outcome.kind` is `terminal`. If a terminal cannot be opened, stop and tell the Keeper. Then run `orca orchestration worker-start --terminal <handle> --item <n> --spec-file <brief>`. Reusing a terminal inherits its settings, so check them at terminal launch. Omit `--model` and `--effort` from `worker-start` unless current help permits them. Verify the host and item link.
+6. Record read-only reviewers' updates on the Orca item. For other read-only workers, write their progress updates into the Quest's progress file.
+7. Keep routine progress on the Orca item. Send the Keeper compact **Decision**, **Blocked**, **Risk**, or **Result** messages with impact, next action, and evidence pointers. Track model choices, state changes, and approvals for the Chronicle.
 
 ## Exceptions
 
@@ -65,9 +66,9 @@ If a picked model lacks a capability the Quest needs, name the missing capabilit
 
 ## Handle a usage limit
 
-If the Keeper has set a stop rule for a provider, a usage limit there stops all work until the Keeper returns. The stop applies to fallback models too.
+If the Keeper has set a stop rule for a provider, a usage limit there stops all work on every provider until the Keeper returns, fallback models included. Stop running workers and bots, note on each Orca item where the work stopped, and send the Keeper one message.
 
-When a standing bot's main model hits a usage limit and no provider stop rule applies, switch the bot to its Keeper-chosen fallback and tell the Keeper.
+When a standing bot's main model hits a usage limit and no provider stop rule applies, switch the bot to its Keeper-chosen fallback. Ask it to continue the interrupted request from its last finished step, and tell the Keeper. If the fallback also hits a limit, or none is set, stop the bot and ask the Keeper.
 
 ### Quest workers
 
@@ -87,7 +88,7 @@ Send this question through the question tool.
 >
 > Which provider, model, and effort should continue this Quest, or should I discard the work?
 
-Offer the same model options, dated hints, **Other**, and **Discard work**. Wait for the Keeper's choice. If the Keeper continues, check the new choice for missing capabilities, then resume in the same worktree with the same contract, Covenant, Start commit, and progress file, the full text of the three skills, and a handover of verified progress and remaining criteria. Apply the approval gates in `warren-covenant` if the Keeper chooses to discard work.
+Offer the same model options, dated hints, **Other**, and **Discard work**. Wait for the Keeper's choice. Do not switch a worker's model automatically or wait for the limit to reset. If the Keeper continues, check the new choice for missing capabilities, then resume in the same worktree with the same contract, Covenant, Start commit, and progress file, the full text of the three skills, and a handover of verified progress and remaining criteria. Before asking for discard approval under `warren-covenant`, show the Keeper the file list. Discard only the changes this Quest made.
 
 ## Review and return
 

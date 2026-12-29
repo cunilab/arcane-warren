@@ -395,7 +395,7 @@
       "name": "Conjuration",
       "discipline": "Collection & formatting",
       "purpose": "Collect and arrange supplied material.",
-      "meaning": "Call on Conjuration to collect, sort, copy, or format supplied material. It names the source of every line and marks what is missing. The bot that asked spot-checks the result.",
+      "meaning": "Call on Conjuration to collect, sort, copy, or format material in the request or from named sources it can already access. It names the source of every line and marks what is missing. The bot that asked spot-checks the result.",
       "outputs": [
         "Source lists",
         "Sorted entries",

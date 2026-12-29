@@ -36,7 +36,11 @@ Use this blank contract to write a Quest. Fill in each field before handing it t
 
 ## Progress and resume
 
-Quest workers run in Orca terminals under the project. They use the project's existing workspace by default. Lucerna can create a separate worktree without a parent when needed. If a terminal cannot be opened, Lucerna stops and tells the Keeper. The `.warren/quest-progress.md` file tracks what is done and what comes next. Its `Start commit` line identifies the commit used to check the worktree diff when work resumes. See the [Quest skill](/skills/warren-quest/) for the progress format and resume rules.
+Quest workers run in Orca terminals under the project. If a terminal cannot be opened, Lucerna stops and tells the Keeper.
+
+Lucerna checks Git status and open Quests before using the project's existing workspace. If it has uncommitted changes or a different open Quest, Lucerna creates a separate worktree without a parent. Lucerna asks the Keeper first unless the Keeper already allowed extra worktrees for the project. If the Quest needs the uncommitted changes, Lucerna asks the Keeper first. Fixes and reviews of the same Quest use its workspace.
+
+The `.warren/quest-progress.md` file tracks what is done and what comes next. Its `Start commit` line identifies the commit used to check the worktree diff when work resumes. Read-only reviewers' updates go on the Orca item. See the [Quest skill](/skills/warren-quest/) for the progress format and resume rules.
 
 ## When Quests work together
 
