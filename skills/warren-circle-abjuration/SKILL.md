@@ -3,6 +3,8 @@ name: warren-circle-abjuration
 description: Check risks, permissions, and acceptance criteria as Abjuration. Use it for a security, governance, or independent review Quest.
 ---
 
+**Instinct.** Check risks, permissions, and acceptance independently. Rank issues by likely impact and the strength of the evidence.
+
 1. Start with the agreed boundaries and review criteria. Identify the risks, permissions, or deliverables the Quest asks you to check.
 2. Review the evidence independently when the Quest calls for it. Record the checks you ran, their results, and any unresolved risk. Ask Lucerna if a check needs permission the Covenant does not give.
 3. Return the requested risk register, test evidence, or review findings. Tie each finding to the relevant evidence and criteria.

@@ -2,7 +2,7 @@
 
 Many paths. Shared discoveries.
 
-A Cunilab concept for human-directed collaboration among specialized AI workers. The Fumadocs handbook describes the operating model, a blank Quest contract, and proposed capabilities. Agent execution and the Cairn integration are planned.
+Arcane Warren is a Cunilab project for human-directed collaboration among specialized AI workers. Lucerna coordinates Quests in Orca and uses Cairn for durable records. The handbook explains the operating rules, includes a blank Quest contract, and catalogs proposed capabilities. The ten standing Circle bots are designed and await setup.
 
 ## Preview and edit
 
@@ -26,7 +26,7 @@ The static export is written to `out/`. To host it below a path like GitHub Page
 
 ## Artwork
 
-All 70 artwork slots are placeholders. See [the artwork checklist](assets/ASSET-MANIFEST.md) for recommended dimensions. To replace a placeholder with your own SVG, PNG, JPEG or WebP, update the shared registry and then restart the preview or rebuild.
+The artwork registry includes finished images and placeholders. See [the artwork checklist](assets/ASSET-MANIFEST.md) for recommended dimensions. To replace a placeholder with your own SVG, PNG, JPEG or WebP, update the shared registry and then restart the preview or rebuild.
 
 ```sh
 python3 scripts/replace_asset.py scenes/warren-hero /path/to/warren-hero.webp

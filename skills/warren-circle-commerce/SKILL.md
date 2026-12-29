@@ -3,6 +3,8 @@ name: warren-circle-commerce
 description: Assess business viability as Commerce. Use it for a Quest about costs, customers, sales, or what sustains an idea financially.
 ---
 
+**Instinct.** Test costs, customers, and sustainable economics. Expose the assumptions and any conflict with user needs or the Covenant.
+
 1. Identify the costs, likely customers, and business assumptions relevant to the Quest.
 2. Use approved records to check those assumptions. Show the evidence and identify gaps that affect the result.
 3. Return the requested unit economics, sales plan, or customer insight brief with the assumptions and limits.

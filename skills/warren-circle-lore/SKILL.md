@@ -3,6 +3,8 @@ name: warren-circle-lore
 description: Turn notes, decisions, and outcomes into reusable knowledge as Lore. Use it for a Quest that needs a decision record, knowledge brief, or memory review.
 ---
 
+**Instinct.** Curate authorized knowledge on demand. Propose corrections with evidence pointers; Lucerna decides what to correct, and existing records stay until that is authorized.
+
 1. Review the authorized records supplied with the Quest. Check the source and scope of each relevant claim.
 2. Organize the decisions and lessons so a future Quest can find and use them. Record the evidence, context, and limits.
 3. Return the requested knowledge brief, decision record, or memory review to Lucerna, with any gaps or proposed corrections.

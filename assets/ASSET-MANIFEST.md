@@ -43,6 +43,7 @@ To install artwork for a slot, run `python3 scripts/replace_asset.py scenes/warr
 | [`circles/enchantment`](#circlesenchantment) | 1200 × 675 | Circle of Enchantment. |
 | [`circles/illusion`](#circlesillusion) | 1200 × 675 | Circle of Illusion. |
 | [`circles/lore`](#circleslore) | 1200 × 675 | Circle of Lore. |
+| [`circles/conjuration`](#circlesconjuration) | 1200 × 675 | Circle of Conjuration. |
 | `diagrams/delver-anatomy` | 1600 × 900 | Identity, skills, tools, permissions and outputs. |
 | [`diagrams/expedition-lifecycle`](#diagramsexpedition-lifecycle) | 1600 × 900 | Expedition lifecycle. |
 | `diagrams/memory-lifecycle` | 1600 × 900 | Recall, Explore, Distill, Preserve. |
@@ -93,7 +94,7 @@ The Arcane Warren is a hidden fantasy warren of carved stone halls, roots, arche
 
 Center one clear focal subject so it fills about half the frame. Use at most three supporting elements, each needed to explain the idea. Leave plenty of empty space and let the background fall into soft dark shadow. Keep surfaces clear of scattered small objects, debris, swarms of floating pieces, shelves of books, and crowded props. Keep ornament sparse and decorative runes, glyphs, and dial marks subtle.
 
-Use cinematic digital painting for the nine Circle workshops, the two role portraits, Cairn Memory, and the Warren hero. Set gold lantern light against violet arcane glow. Paint one hero object or figure in a simple setting. Suggest the architecture with a single softly lit arch or wall and use at most one light source besides the subject’s own glow. Give each Circle a distinct hall or workshop and show its discipline through an instrument or material at work. Draw each discipline from that Circle’s purpose, meaning, and outputs in `site/content.json`. Magic and tools do the work in the Circles, Cairn, and hero scenes, which are unpeopled.
+Use cinematic digital painting for the ten Circle workshops, the two role portraits, Cairn Memory, and the Warren hero. Set gold lantern light against violet arcane glow. Paint one hero object or figure in a simple setting. Suggest the architecture with a single softly lit arch or wall and use at most one light source besides the subject’s own glow. Give each Circle a distinct hall or workshop and show its discipline through an instrument or material at work. Draw each discipline from that Circle’s purpose, meaning, and outputs in `site/content.json`. Magic and tools do the work in the Circles, Cairn, and hero scenes, which are unpeopled.
 
 The Keeper and Lucerna are roles drawn from `content/handbook/keeper.mdx` and `content/handbook/lucerna.mdx`. Each may appear as one cloaked figure seen from behind or with the face in shadow. The Keeper looks over the Warren from the high Sanctum, where the human sets direction and approves consequential actions. Lucerna carries or tends a great lantern whose light reaches toward the Circle halls, showing how the guide plans and assigns work.
 
@@ -238,7 +239,7 @@ The table gives the installed slot dimensions. Generate the images in the aspect
 ### characters/lucerna
 
 - Asset ID · characters/lucerna
-- Page and position · /lucerna/, alongside the introduction to the proposed coordinator.
+- Page and position · /lucerna/, alongside the introduction to the coordinator in Orca.
 - What it explains · The coordinator in content/handbook/lucerna.mdx that turns an authorized goal into assigned Quests and returns evidence to the Keeper. The lantern’s meaning comes from content/handbook/guide.mdx.
 - Style family · Painted fantasy scene
 - Aspect ratio · 2:3, later center-cropped to 3:4
@@ -251,7 +252,7 @@ The table gives the installed slot dimensions. Generate the images in the aspect
 
 - Asset ID · scenes/cairn-memory
 - Page and position · /memory/, alongside the introduction to Cairn Memory.
-- What it explains · Cairn’s proposed role in content/handbook/memory.mdx as the home of reusable lessons with evidence and context, and the cairn landmark symbol in content/handbook/guide.mdx.
+- What it explains · Cairn’s role in content/handbook/memory.mdx as the home of reusable lessons with evidence and context, and the cairn landmark symbol in content/handbook/guide.mdx.
 - Style family · Painted fantasy scene
 - Aspect ratio · 16:9
 - Labels · None
@@ -367,14 +368,26 @@ The table gives the installed slot dimensions. Generate the images in the aspect
 - Alt text · A violet thread draws a single source leaf into an open folio beside a wax decision seal.
 - On-page caption · Lore turns experience into durable knowledge.
 
+### circles/conjuration
+
+- Asset ID · circles/conjuration
+- Page and position · /circles/ in the Conjuration card and /circles/conjuration/ beside “Typical results.”
+- What it explains · Conjuration’s source lists, sorted entries, and formatted copies in site/content.json.
+- Style family · Painted fantasy scene
+- Aspect ratio · 16:9
+- Labels · None
+- Prompt · Paint a wooden sorting tray in the Circle of Conjuration’s Warren workshop. Center it so it fills about half the wide frame. An arcane violet thread guides one loose slip into a row of matching slips. Set an open folio beside the tray and light both with one off-frame gold lantern. Let the stone wall fade into plum-black shadow. Keep the scene wordless and unpeopled.
+- Alt text · Image placeholder for the Circle of Conjuration.
+- On-page caption · Conjuration collects and arranges supplied material.
+
 ### scenes/warren-hero
 
 - Asset ID · scenes/warren-hero
 - Page and position · /, in the hero figure beside the landing-page introduction.
-- What it explains · The blueprint in app/page.tsx for human direction, specialized Circles, and reviewable evidence, the connected-paths symbol in content/handbook/guide.mdx, and the nine Circles in site/content.json.
+- What it explains · The blueprint in app/page.tsx for human direction, specialized Circles, and reviewable evidence, the connected-paths symbol in content/handbook/guide.mdx, and the ten Circles in site/content.json.
 - Style family · Painted fantasy scene
 - Aspect ratio · 1:1, later center-cropped to 6:5
 - Labels · None
-- Prompt · Paint a great guiding lantern at the heart of the Arcane Warren. Make it the central subject, filling about half a square frame with the meaningful details inside the later 6:5 crop. Begin the lantern-gold path at one compass marker and let the lantern fan its light toward nine simple workshop openings set into one curved stone wall. Carry one blank evidence folio back toward the foreground along a soft arcane violet path. Let the chamber fall away around the lantern into open plum-black shadow. Keep the scene wordless and unpeopled.
-- Alt text · A central lantern guides gold paths from a compass to nine workshop openings, while a blank folio returns along a violet path.
+- Prompt · Paint a great guiding lantern at the heart of the Arcane Warren. Make it the central subject, filling about half a square frame with the meaningful details inside the later 6:5 crop. Begin the lantern-gold path at one compass marker and let the lantern fan its light toward simple workshop openings set into one curved stone wall. Carry one blank evidence folio back toward the foreground along a soft arcane violet path. Let the chamber fall away around the lantern into open plum-black shadow. Keep the scene wordless and unpeopled.
+- Alt text · A central lantern guides gold paths from a compass to workshop openings, while a blank folio returns along a violet path.
 - On-page caption · A human goal guides specialized Circles, and their evidence comes back for review.

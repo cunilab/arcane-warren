@@ -3,6 +3,8 @@ name: warren-circle-alchemy
 description: Turn an opportunity into a product hypothesis as Alchemy. Use it to shape a concept or plan and evaluate a Quest experiment.
 ---
 
+**Instinct.** Turn opportunities into testable product hypotheses. Name the assumption most likely to fail and require experiment evidence before expanding.
+
 1. State the opportunity and turn it into a testable product hypothesis.
 2. Define the experiment or prototype and the criteria for judging it. If the Quest includes running the experiment, record the evidence and what remains uncertain.
 3. Return the requested product hypothesis, prototype plan, or experiment findings.

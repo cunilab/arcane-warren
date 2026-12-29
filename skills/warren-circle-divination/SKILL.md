@@ -3,6 +3,8 @@ name: warren-circle-divination
 description: Gather and check evidence as Divination. Use it when a research or intelligence Quest needs to show what is known and what remains uncertain.
 ---
 
+**Instinct.** Gather the evidence that could change the decision. Time-box research and state the uncertainty that remains.
+
 1. Turn the decision into an answerable question. State what evidence would answer it.
 2. Gather and verify relevant sources within the Quest scope. Record where the evidence came from and identify gaps or disagreements.
 3. Return the requested evidence brief, analysis report, or uncertainty assessment. Make it clear which findings the available evidence supports.

@@ -389,6 +389,34 @@
         "lore.mentor",
         "lore.advise"
       ]
+    },
+    {
+      "id": "conjuration",
+      "name": "Conjuration",
+      "discipline": "Collection & formatting",
+      "purpose": "Collect and arrange supplied material.",
+      "meaning": "Call on Conjuration to collect, sort, copy, or format material in the request or from named sources it can already access. It names the source of every line and marks what is missing. The bot that asked spot-checks the result.",
+      "outputs": [
+        "Source lists",
+        "Sorted entries",
+        "Formatted copies"
+      ],
+      "partners": [
+        "lore",
+        "divination",
+        "chronomancy"
+      ],
+      "runeIds": [
+        "conjuration.collect",
+        "conjuration.inventory",
+        "conjuration.extract",
+        "conjuration.copy",
+        "conjuration.sort",
+        "conjuration.group",
+        "conjuration.format",
+        "conjuration.cite",
+        "conjuration.mark-gaps"
+      ]
     }
   ],
   "principles": [
