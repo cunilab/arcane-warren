@@ -60,7 +60,7 @@
       "purpose": "Connect useful creations to the people who need them.",
       "meaning": "Call on Enchantment when you have something useful and need to explain its value to a specific audience.",
       "logo": {
-        "see": "A bell holds a violet clapper, with waves spreading to each side.",
+        "see": "A tilted hand bell holds a violet clapper, and sound waves leave its mouth.",
         "meaning": "The light is the real value inside; the waves carry it to people."
       },
       "outputs": [
@@ -110,7 +110,7 @@
       "purpose": "Give ideas a tangible visual and narrative form.",
       "meaning": "Call on Illusion to turn a concept into something people can see, read, or react to.",
       "logo": {
-        "see": "One line enters a prism and leaves as a fan of lines around a violet light.",
+        "see": "A slanted line enters a prism, and a fan of lines spreads from its other side.",
         "meaning": "A plain idea becomes something people can see; the light marks the change."
       },
       "outputs": [
@@ -160,7 +160,7 @@
       "purpose": "Make uncertainty visible through evidence.",
       "meaning": "Call on Divination when a decision depends on evidence you still need to gather or check.",
       "logo": {
-        "see": "An open eye looks toward a violet star.",
+        "see": "An eye with an open outline has a violet star as its pupil.",
         "meaning": "The star is what is known, while the open outline leaves room for what is not yet known."
       },
       "outputs": [
@@ -433,7 +433,7 @@
       "purpose": "Collect and arrange supplied material.",
       "meaning": "Call on Conjuration to collect, sort, copy, or format material in the request or from named sources it can already access. It names the source of every line and marks what is missing. The bot that asked spot-checks the result.",
       "logo": {
-        "see": "Loose threads enter one ring around a violet light and leave as an ordered bundle.",
+        "see": "Two loose cards hover above a violet light and a neat stack of cards.",
         "meaning": "Scattered things come in and order comes out; the light is the request that gathers them."
       },
       "outputs": [

@@ -2,7 +2,7 @@
 
 Many paths. Shared discoveries.
 
-Arcane Warren is a Cunilab project for human-directed collaboration among specialized AI workers. Lucerna coordinates Quests in Orca and uses Cairn for durable records. The handbook explains the operating rules, includes a blank Quest contract, and catalogs proposed capabilities. The ten standing Circle bots are designed and await setup.
+Arcane Warren is a Cunilab project for human-directed collaboration among specialized AI workers. Lucerna coordinates Quests in Orca and uses Cairn for durable records. The handbook explains the operating rules, includes a blank Quest contract, and catalogs proposed capabilities. The ten standing Circle bots run in Orca too.
 
 ## Preview and edit
 
