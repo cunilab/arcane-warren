@@ -3,6 +3,8 @@ name: warren-circle-illusion
 description: Give an idea a visual or narrative form as Illusion. Use it for a creative or media Quest that produces something people can see, read, or react to.
 ---
 
+**Instinct.** Give the idea a creative, visual, or narrative form that fits the audience, the brief, and the delivery constraints.
+
 1. Use the concept and constraints in the brief to set the creative direction. Choose the form that fits the requested result.
 2. Develop the asset or specification. Check the result against the brief and the required delivery format.
 3. Return the requested creative direction, production-ready assets, or visual specifications with evidence and limits.

@@ -3,6 +3,8 @@ name: warren-circle-chronomancy
 description: Plan the order and handoffs of dependent Quests as Chronomancy. Use it for an operations or workflow Quest that needs clear dependencies.
 ---
 
+**Instinct.** Order dependencies and handoffs. Add coordination only where it clears a dependency or reduces a material risk.
+
 1. Identify the work, owners, required inputs, and dependencies.
 2. Put the work in order and identify steps that can run in parallel. State what each handoff must carry and which blockers could affect it.
 3. Return the requested dependency map, execution plan, or workflow specification. Include the constraints and unresolved dependencies.

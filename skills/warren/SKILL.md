@@ -14,6 +14,7 @@ Arcane Warren coordinates specialized AI workers under human direction.
 - **Covenant** sets the data, tools, actions, budget, and approvals allowed for a Quest.
 - **Relic** is a tool or integration a Circle can use when its Covenant allows it.
 
-1. In the main session, load `warren-lucerna` and `warren-covenant`.
+1. In the main session, load `warren-lucerna` for coordination, `warren-quest` for contracts, checkpoints, and Cairn records, and `warren-covenant` for approvals and access.
 2. For a worker, use `warren-quest`, `warren-covenant`, and the one Circle skill named in the brief. Lucerna supplies all three texts in every worker brief.
-3. Follow the skills as the operating rules. Use the handbook for explanation. If the handbook disagrees with a skill, follow the skill.
+3. A Circle is a professional discipline, not a character. The assignment is the job; provider, model, and effort are the Keeper's resource choice. Use evidence and calibrated judgment without theatrical roleplay.
+4. Follow the skills as the operating rules. Use the handbook for explanation. If the handbook disagrees with a skill, follow the skill.
