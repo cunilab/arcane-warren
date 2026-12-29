@@ -44,6 +44,16 @@ To install artwork for a slot, run `python3 scripts/replace_asset.py scenes/warr
 | [`circles/illusion`](#circlesillusion) | 1200 × 675 | Circle of Illusion. |
 | [`circles/lore`](#circleslore) | 1200 × 675 | Circle of Lore. |
 | [`circles/conjuration`](#circlesconjuration) | 1200 × 675 | Circle of Conjuration. |
+| `circles/logos/abjuration` | 512 × 512 | Logo for the Circle of Abjuration; transparent background, 1:1 square. |
+| `circles/logos/alchemy` | 512 × 512 | Logo for the Circle of Alchemy; transparent background, 1:1 square. |
+| `circles/logos/artifice` | 512 × 512 | Logo for the Circle of Artifice; transparent background, 1:1 square. |
+| `circles/logos/chronomancy` | 512 × 512 | Logo for the Circle of Chronomancy; transparent background, 1:1 square. |
+| `circles/logos/commerce` | 512 × 512 | Logo for the Circle of Commerce; transparent background, 1:1 square. |
+| `circles/logos/conjuration` | 512 × 512 | Logo for the Circle of Conjuration; transparent background, 1:1 square. |
+| `circles/logos/divination` | 512 × 512 | Logo for the Circle of Divination; transparent background, 1:1 square. |
+| `circles/logos/enchantment` | 512 × 512 | Logo for the Circle of Enchantment; transparent background, 1:1 square. |
+| `circles/logos/illusion` | 512 × 512 | Logo for the Circle of Illusion; transparent background, 1:1 square. |
+| `circles/logos/lore` | 512 × 512 | Logo for the Circle of Lore; transparent background, 1:1 square. |
 | `diagrams/delver-anatomy` | 1600 × 900 | Identity, skills, tools, permissions and outputs. |
 | [`diagrams/expedition-lifecycle`](#diagramsexpedition-lifecycle) | 1600 × 900 | Expedition lifecycle. |
 | `diagrams/memory-lifecycle` | 1600 × 900 | Recall, Explore, Distill, Preserve. |

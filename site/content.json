@@ -6,6 +6,10 @@
       "discipline": "Engineering & technology",
       "purpose": "Build reliable technology from ideas.",
       "meaning": "Call on Artifice to assess feasibility, design a system, or turn a scoped idea into a prototype you can test.",
+      "logo": {
+        "see": "A gear has one tooth still moving into place around a violet core.",
+        "meaning": "An idea works when every part fits; the light is the idea running."
+      },
       "outputs": [
         "Technical designs",
         "Working prototypes",
@@ -55,6 +59,10 @@
       "discipline": "Marketing & communication",
       "purpose": "Connect useful creations to the people who need them.",
       "meaning": "Call on Enchantment when you have something useful and need to explain its value to a specific audience.",
+      "logo": {
+        "see": "A bell holds a violet clapper, with waves spreading to each side.",
+        "meaning": "The light is the real value inside; the waves carry it to people."
+      },
       "outputs": [
         "Campaign briefs",
         "Channel strategies",
@@ -101,6 +109,10 @@
       "discipline": "Creative & media",
       "purpose": "Give ideas a tangible visual and narrative form.",
       "meaning": "Call on Illusion to turn a concept into something people can see, read, or react to.",
+      "logo": {
+        "see": "One line enters a prism and leaves as a fan of lines around a violet light.",
+        "meaning": "A plain idea becomes something people can see; the light marks the change."
+      },
       "outputs": [
         "Creative direction",
         "Production-ready assets",
@@ -147,6 +159,10 @@
       "discipline": "Research & intelligence",
       "purpose": "Make uncertainty visible through evidence.",
       "meaning": "Call on Divination when a decision depends on evidence you still need to gather or check.",
+      "logo": {
+        "see": "An open eye looks toward a violet star.",
+        "meaning": "The star is what is known, while the open outline leaves room for what is not yet known."
+      },
       "outputs": [
         "Evidence briefs",
         "Analysis reports",
@@ -193,6 +209,10 @@
       "discipline": "Product & innovation",
       "purpose": "Transform hypotheses into tested creations.",
       "meaning": "Call on Alchemy to shape an opportunity into a product concept and decide what experiment would test it.",
+      "logo": {
+        "see": "Two streams meet inside a flask and rise toward a violet spark.",
+        "meaning": "Ideas are mixed and tested; the light is the idea that proves itself."
+      },
       "outputs": [
         "Product hypotheses",
         "Prototype plans",
@@ -230,6 +250,10 @@
       "discipline": "Business & finance",
       "purpose": "Connect creation with sustainable business value.",
       "meaning": "Call on Commerce to understand what an idea might cost, who would pay for it, and what keeps it viable.",
+      "logo": {
+        "see": "Level scales hold a violet light at their centre.",
+        "meaning": "The two sides weigh cost and value; the light is the balance that keeps an idea alive."
+      },
       "outputs": [
         "Unit economics",
         "Sales plans",
@@ -276,6 +300,10 @@
       "discipline": "Security & governance",
       "purpose": "Protect the integrity of the Warren and its outputs.",
       "meaning": "Call on Abjuration to identify risks, check boundaries, or independently review whether a result meets its criteria.",
+      "logo": {
+        "see": "A shield surrounds an open, glowing keyhole.",
+        "meaning": "Protection is not a wall; the light shows that checked work can pass."
+      },
       "outputs": [
         "Risk registers",
         "Test evidence",
@@ -313,6 +341,10 @@
       "discipline": "Operations & coordination",
       "purpose": "Make collaboration predictable and manageable.",
       "meaning": "Call on Chronomancy when several Quests depend on each other and you need an order of work and clear handoffs.",
+      "logo": {
+        "see": "Two paths cross to form an hourglass around a violet light.",
+        "meaning": "Work moves in order and at the right time; the light marks the handoff between jobs."
+      },
       "outputs": [
         "Dependency maps",
         "Execution plans",
@@ -350,6 +382,10 @@
       "discipline": "Knowledge & learning",
       "purpose": "Turn experience into durable knowledge.",
       "meaning": "Call on Lore to turn scattered notes and outcomes into decisions and lessons that future Quests can find and use.",
+      "logo": {
+        "see": "A branch grows from a violet seed in the centre of an open book.",
+        "meaning": "Knowledge written down keeps growing; the light is a lesson ready to use again."
+      },
       "outputs": [
         "Knowledge briefs",
         "Decision records",
@@ -396,6 +432,10 @@
       "discipline": "Collection & formatting",
       "purpose": "Collect and arrange supplied material.",
       "meaning": "Call on Conjuration to collect, sort, copy, or format material in the request or from named sources it can already access. It names the source of every line and marks what is missing. The bot that asked spot-checks the result.",
+      "logo": {
+        "see": "Loose threads enter one ring around a violet light and leave as an ordered bundle.",
+        "meaning": "Scattered things come in and order comes out; the light is the request that gathers them."
+      },
       "outputs": [
         "Source lists",
         "Sorted entries",

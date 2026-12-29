@@ -289,6 +289,76 @@
     "caption": "Conjuration collects and arranges supplied material.",
     "alt": "A violet thread guides a loose blank slip toward a row of slips in a wood and brass sorting tray, lit by a lantern."
   },
+  "circles/logos/abjuration": {
+    "path": "assets/images/circles/logos/abjuration.svg",
+    "label": "Circle of Abjuration logo",
+    "width": 512,
+    "height": 512,
+    "description": "Logo for the Circle of Abjuration; transparent background, 1:1 square."
+  },
+  "circles/logos/alchemy": {
+    "path": "assets/images/circles/logos/alchemy.svg",
+    "label": "Circle of Alchemy logo",
+    "width": 512,
+    "height": 512,
+    "description": "Logo for the Circle of Alchemy; transparent background, 1:1 square."
+  },
+  "circles/logos/artifice": {
+    "path": "assets/images/circles/logos/artifice.svg",
+    "label": "Circle of Artifice logo",
+    "width": 512,
+    "height": 512,
+    "description": "Logo for the Circle of Artifice; transparent background, 1:1 square."
+  },
+  "circles/logos/chronomancy": {
+    "path": "assets/images/circles/logos/chronomancy.svg",
+    "label": "Circle of Chronomancy logo",
+    "width": 512,
+    "height": 512,
+    "description": "Logo for the Circle of Chronomancy; transparent background, 1:1 square."
+  },
+  "circles/logos/commerce": {
+    "path": "assets/images/circles/logos/commerce.svg",
+    "label": "Circle of Commerce logo",
+    "width": 512,
+    "height": 512,
+    "description": "Logo for the Circle of Commerce; transparent background, 1:1 square."
+  },
+  "circles/logos/conjuration": {
+    "path": "assets/images/circles/logos/conjuration.svg",
+    "label": "Circle of Conjuration logo",
+    "width": 512,
+    "height": 512,
+    "description": "Logo for the Circle of Conjuration; transparent background, 1:1 square."
+  },
+  "circles/logos/divination": {
+    "path": "assets/images/circles/logos/divination.svg",
+    "label": "Circle of Divination logo",
+    "width": 512,
+    "height": 512,
+    "description": "Logo for the Circle of Divination; transparent background, 1:1 square."
+  },
+  "circles/logos/enchantment": {
+    "path": "assets/images/circles/logos/enchantment.svg",
+    "label": "Circle of Enchantment logo",
+    "width": 512,
+    "height": 512,
+    "description": "Logo for the Circle of Enchantment; transparent background, 1:1 square."
+  },
+  "circles/logos/illusion": {
+    "path": "assets/images/circles/logos/illusion.svg",
+    "label": "Circle of Illusion logo",
+    "width": 512,
+    "height": 512,
+    "description": "Logo for the Circle of Illusion; transparent background, 1:1 square."
+  },
+  "circles/logos/lore": {
+    "path": "assets/images/circles/logos/lore.svg",
+    "label": "Circle of Lore logo",
+    "width": 512,
+    "height": 512,
+    "description": "Logo for the Circle of Lore; transparent background, 1:1 square."
+  },
   "diagrams/delver-anatomy": {
     "path": "assets/images/diagrams/delver-anatomy.svg",
     "label": "Circle anatomy",

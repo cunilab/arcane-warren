@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { circles, getArt, getCircle, getCircleRunes, principles, relics, stages } from '@/lib/warren';
+import { CircleLogo } from './circle-logo';
 import { RuneCatalogView } from './rune-catalog';
 import { ZoomableImage } from './zoom-image';
 
@@ -88,7 +89,10 @@ export function CircleDirectory() {
           <li key={circle.id} className="warren-panel">
             <PlaceholderImage id={`circles/${circle.id}`} />
             <div className="warren-directory-copy">
-              <h2><Link href={`/circles/${circle.id}/`}>{circle.name}</Link></h2>
+              <h2 className="warren-circle-heading">
+                <CircleLogo id={circle.id} size={28} />
+                <Link href={`/circles/${circle.id}/`}>{circle.name}</Link>
+              </h2>
               <span className="warren-kicker">{circle.discipline}</span>
               <p>{circle.purpose}</p>
               <Link className="warren-count-link" href={`/runes/#${circle.id}`}>{circle.runeIds.length} proposed Runes</Link>
@@ -111,6 +115,14 @@ export function CircleProfile({ id }: { id: string }) {
     <>
       <Banner id={`circles/${circle.id}`} title={circle.name} summary={`${circle.discipline}. ${circle.purpose}`} />
       <p>{circle.meaning}</p>
+      <section className="not-prose warren-panel warren-logo-meaning" aria-labelledby="logo-meaning">
+        <CircleLogo id={circle.id} size={76} alt={circle.logo.see} />
+        <div>
+          <h2 id="logo-meaning">What this logo means</h2>
+          <p>{circle.logo.see}</p>
+          <p>{circle.logo.meaning}</p>
+        </div>
+      </section>
       <div className="not-prose warren-circle-facts">
         <section className="warren-panel" aria-labelledby="typical-results">
           <h2 id="typical-results">Typical results</h2>
@@ -214,6 +226,7 @@ export function RuneCatalog() {
         id: circle.id,
         name: circle.name,
         discipline: circle.discipline,
+        logo: <CircleLogo id={circle.id} size={18} />,
         barWidth: `${circle.runeIds.length / largestGroup * 100}%`,
         runes: getCircleRunes(circle),
       }))} />

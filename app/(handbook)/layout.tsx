@@ -1,12 +1,34 @@
 import type { ReactNode } from 'react';
+import type * as PageTree from 'fumadocs-core/page-tree';
 import { DocsLayout } from 'fumadocs-ui/layouts/docs';
+import { CircleLogo } from '@/components/circle-logo';
 import { source } from '@/lib/source';
-import { getArt } from '@/lib/warren';
+import { circles, getArt } from '@/lib/warren';
+
+const circleIds = new Set(circles.map((circle) => circle.id));
+
+function addCircleLogos(nodes: PageTree.Node[]): PageTree.Node[] {
+  return nodes.map((node) => {
+    if (node.type === 'folder') {
+      return { ...node, children: addCircleLogos(node.children) };
+    }
+    if (node.type === 'page') {
+      const match = node.url.match(/^\/circles\/([^/]+)\/?$/);
+      if (match && circleIds.has(match[1])) {
+        return { ...node, icon: <CircleLogo id={match[1]} size={18} /> };
+      }
+    }
+    return node;
+  });
+}
 
 export default function HandbookLayout({ children }: { children: ReactNode }) {
+  const pageTree = source.getPageTree();
+  const tree = { ...pageTree, children: addCircleLogos(pageTree.children) };
+
   return (
     <DocsLayout
-      tree={source.getPageTree()}
+      tree={tree}
       nav={{
         title: (
           <>
