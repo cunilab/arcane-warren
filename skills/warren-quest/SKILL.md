@@ -14,9 +14,9 @@ Fill in all four fields before dispatch. Keep provider, model, and effort out of
 
 Lucerna saves the approved contract in Cairn as a decision record and puts its ID on the Orca item and in the brief. When Cairn is available, fetch the contract by ID within your own access. The brief alone must still be enough to work through a Cairn outage.
 
-## Work in the Quest worktree
+## Work in the project's workspace
 
-1. Use the Git worktree named in the brief. Follow the pasted Circle skill and Quest contract. Use only the data, tools, and actions allowed by the Covenant. Ask Lucerna when a required input, decision, or permission is missing.
+1. Use the project workspace or extra worktree named in the brief. See `warren-lucerna` for the dispatch rules. Follow the pasted Circle skill and Quest contract. Use only the data, tools, and actions allowed by the Covenant. Ask Lucerna when a required input, decision, or permission is missing.
 2. After **every step**, report progress using the four headings below. If you can write files, update `.warren/quest-progress.md` in the worktree root. If you are read-only, send the update to Lucerna in a message so Lucerna can write it to the file. Keep updates short and send or save them as you go because a usage limit can stop you before a final note. Treat the file as a Quest record and leave it out of any proposed merge.
 
 Keep the `Start commit` line in the progress file as Lucerna wrote it. Use these four headings in the progress file or message.

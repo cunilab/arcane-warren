@@ -97,7 +97,7 @@
     "label": "Lucerna",
     "width": 900,
     "height": 1200,
-    "description": "Asset ID · characters/lucerna\nPage and position · /lucerna/, alongside the introduction to the proposed coordinator.\nWhat it explains · The coordinator in content/handbook/lucerna.mdx that turns an authorized goal into assigned Quests and returns evidence to the Keeper. The lantern’s meaning comes from content/handbook/guide.mdx.\nStyle family · Painted fantasy scene\nAspect ratio · 2:3, later center-cropped to 3:4\nLabels · None\nPrompt · Paint Lucerna as a hooded guide holding a brass lantern at a junction in the Arcane Warren. Center the figure and lantern as one silhouette filling about half the vertical 2:3 frame, with room for the later 3:4 crop. Let the lantern send two clear gold beams along separate routes, with a faint arcane violet tint at their tips. Show an empty evidence tray in a shallow stone recess within reach. Suggest the hall with one softly lit arch and let the rest sink into open plum-black shadow. Keep the portrait wordless.",
+    "description": "Asset ID · characters/lucerna\nPage and position · /lucerna/, alongside the introduction to the coordinator in Orca.\nWhat it explains · The coordinator in content/handbook/lucerna.mdx that turns an authorized goal into assigned Quests and returns evidence to the Keeper. The lantern’s meaning comes from content/handbook/guide.mdx.\nStyle family · Painted fantasy scene\nAspect ratio · 2:3, later center-cropped to 3:4\nLabels · None\nPrompt · Paint Lucerna as a hooded guide holding a brass lantern at a junction in the Arcane Warren. Center the figure and lantern as one silhouette filling about half the vertical 2:3 frame, with room for the later 3:4 crop. Let the lantern send two clear gold beams along separate routes, with a faint arcane violet tint at their tips. Show an empty evidence tray in a shallow stone recess within reach. Suggest the hall with one softly lit arch and let the rest sink into open plum-black shadow. Keep the portrait wordless.",
     "caption": "Lucerna turns one approved goal into Quests with owners, then brings the evidence back for the Keeper to review.",
     "alt": "A hooded figure holds a lantern that sends two beams to the floor. An empty tray sits in front, and a tunnel opens behind."
   },
@@ -280,6 +280,15 @@
     "caption": "Lore turns experience into durable knowledge.",
     "alt": "An open book with blank pages has a violet thread running to a wax seal on the right page."
   },
+  "circles/conjuration": {
+    "path": "assets/images/circles/conjuration.svg",
+    "label": "Circle of Conjuration",
+    "width": 1200,
+    "height": 675,
+    "description": "Asset ID · circles/conjuration\nPage and position · /circles/ in the Conjuration card and /circles/conjuration/ beside “Typical results.”\nWhat it explains · Conjuration’s source lists, sorted entries, and formatted copies in site/content.json.\nStyle family · Painted fantasy scene\nAspect ratio · 16:9\nLabels · None\nPrompt · Paint a wooden sorting tray in the Circle of Conjuration’s Warren workshop. Center it so it fills about half the wide frame. An arcane violet thread guides one loose slip into a row of matching slips. Set an open folio beside the tray and light both with one off-frame gold lantern. Let the stone wall fade into plum-black shadow. Keep the scene wordless and unpeopled.",
+    "caption": "Conjuration collects and arranges supplied material.",
+    "alt": "Image placeholder for the Circle of Conjuration."
+  },
   "diagrams/delver-anatomy": {
     "path": "assets/images/diagrams/delver-anatomy.svg",
     "label": "Circle anatomy",
@@ -322,7 +331,7 @@
     "label": "Cairn Memory",
     "width": 1200,
     "height": 675,
-    "description": "Asset ID · scenes/cairn-memory\nPage and position · /memory/, alongside the introduction to Cairn Memory.\nWhat it explains · Cairn’s proposed role in content/handbook/memory.mdx as the home of reusable lessons with evidence and context, and the cairn landmark symbol in content/handbook/guide.mdx.\nStyle family · Painted fantasy scene\nAspect ratio · 16:9\nLabels · None\nPrompt · Paint a weathered stone cairn at a quiet crossroads in the Arcane Warren. Center the cairn so it fills about half the wide 16:9 frame. In a single niche, use one glowing arcane violet thread to tie a blank lesson slip to its source folio. Let light from one off-frame lantern warm the stones to gold. Suggest the crossroads with two plain floor paths and one softly lit wall that falls away into open plum-black shadow. Keep the scene wordless and unpeopled.",
+    "description": "Asset ID · scenes/cairn-memory\nPage and position · /memory/, alongside the introduction to Cairn Memory.\nWhat it explains · Cairn’s role in content/handbook/memory.mdx as the home of reusable lessons with evidence and context, and the cairn landmark symbol in content/handbook/guide.mdx.\nStyle family · Painted fantasy scene\nAspect ratio · 16:9\nLabels · None\nPrompt · Paint a weathered stone cairn at a quiet crossroads in the Arcane Warren. Center the cairn so it fills about half the wide 16:9 frame. In a single niche, use one glowing arcane violet thread to tie a blank lesson slip to its source folio. Let light from one off-frame lantern warm the stones to gold. Suggest the crossroads with two plain floor paths and one softly lit wall that falls away into open plum-black shadow. Keep the scene wordless and unpeopled.",
     "caption": "A later Quest can look up a lesson, check the evidence it came from, and see where that lesson applies.",
     "alt": "A stone cairn at a fork in the path. In its niche, a violet thread ties a book to a loose page."
   },
@@ -345,7 +354,7 @@
     "label": "Warren hero",
     "width": 1200,
     "height": 1000,
-    "description": "Asset ID · scenes/warren-hero\nPage and position · /, in the hero figure beside the landing-page introduction.\nWhat it explains · The blueprint in app/page.tsx for human direction, specialized Circles, and reviewable evidence, the connected-paths symbol in content/handbook/guide.mdx, and the nine Circles in site/content.json.\nStyle family · Painted fantasy scene\nAspect ratio · 1:1, later center-cropped to 6:5\nLabels · None\nPrompt · Paint a great guiding lantern at the heart of the Arcane Warren. Make it the central subject, filling about half a square frame with the meaningful details inside the later 6:5 crop. Begin the lantern-gold path at one compass marker and let the lantern fan its light toward nine simple workshop openings set into one curved stone wall. Carry one blank evidence folio back toward the foreground along a soft arcane violet path. Let the chamber fall away around the lantern into open plum-black shadow. Keep the scene wordless and unpeopled.",
+    "description": "Asset ID · scenes/warren-hero\nPage and position · /, in the hero figure beside the landing-page introduction.\nWhat it explains · The blueprint in app/page.tsx for human direction, specialized Circles, and reviewable evidence, the connected-paths symbol in content/handbook/guide.mdx, and the ten Circles in site/content.json.\nStyle family · Painted fantasy scene\nAspect ratio · 1:1, later center-cropped to 6:5\nLabels · None\nPrompt · Paint a great guiding lantern at the heart of the Arcane Warren. Make it the central subject, filling about half a square frame with the meaningful details inside the later 6:5 crop. Begin the lantern-gold path at one compass marker and let the lantern fan its light toward simple workshop openings set into one curved stone wall. Carry one blank evidence folio back toward the foreground along a soft arcane violet path. Let the chamber fall away around the lantern into open plum-black shadow. Keep the scene wordless and unpeopled.",
     "caption": "Your goal goes to specialized Circles. The evidence comes back for you to review.",
     "alt": "A large lantern stands on a round platform in a circular stone hall. A gold path runs to it from an arch, and a closed book lies on a violet path in front."
   },
