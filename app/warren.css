@@ -115,6 +115,12 @@ body {
 .warren-role .warren-zoom-open img { aspect-ratio: 3 / 4; object-fit: cover; }
 .warren-role-copy p { margin: 0; }
 .warren-role-copy > p + p { margin-top: .85rem; }
+.warren-circle-logo { display: block; flex: none; object-fit: contain; }
+.warren-circle-heading { display: flex; align-items: center; gap: .5rem; }
+.warren-circle-link { display: inline-flex; align-items: center; gap: .35rem; }
+.warren-logo-meaning { display: flex; align-items: center; gap: 1rem; margin-block: 1rem; }
+.warren-logo-meaning h2 { margin: 0 0 .35rem; font-size: 1.15rem; }
+.warren-logo-meaning p { margin-top: .25rem; }
 .warren-circle-facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: .75rem; margin-block: 1rem; }
 .warren-circle-facts h2 { margin: 0 0 .4rem; font-size: 1.15rem; }
 .warren-circle-facts ul { margin: 0; padding-inline-start: 1.15rem; }
@@ -236,5 +242,6 @@ ol.warren-diagram-key { padding-inline-start: 1.35rem; list-style: decimal; }
   .warren-relics th, .warren-relics td { display: block; width: auto; padding: .15rem .9rem; border-top: 0; }
 }
 @media (max-width: 420px) {
+  .warren-logo-meaning { align-items: flex-start; gap: .8rem; }
   .warren-contract > div, .warren-rune-brief dl > div { grid-template-columns: 1fr; }
 }

@@ -74,6 +74,18 @@ for path, p in pages.items():
 for key in registered:
     if not (PROJECT / key).is_file(): errors.append(f"Missing source artwork: {key}")
     if not (ROOT / key).is_file(): errors.append(f"Missing exported artwork: {key}")
+for circle in content["circles"]:
+    cid = circle["id"]
+    logo_id = f"circles/logos/{cid}"
+    if logo_id not in registry:
+        errors.append(f"Missing logo asset entry: {logo_id}")
+    else:
+        logo_path = registry[logo_id]["path"]
+        if not (PROJECT / logo_path).is_file(): errors.append(f"Missing Circle logo file: {logo_path}")
+        if not (ROOT / logo_path).is_file(): errors.append(f"Missing exported Circle logo file: {logo_path}")
+    logo = circle.get("logo")
+    if not isinstance(logo, dict) or not str(logo.get("see", "")).strip() or not str(logo.get("meaning", "")).strip():
+        errors.append(f"Missing logo meaning text for Circle: {cid}")
 print(f"Checked {len(pages)} HTML pages, {count} internal references and {len(registered)} registered assets.")
 if errors:
     print("\n".join(errors))

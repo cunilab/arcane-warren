@@ -1,12 +1,13 @@
 'use client';
 
 import Link from 'next/link';
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState, type ReactNode } from 'react';
 
 type RuneGroup = {
   id: string;
   name: string;
   discipline: string;
+  logo: ReactNode;
   barWidth: string;
   runes: {
     id: string;
@@ -107,7 +108,10 @@ export function RuneCatalogView({ groups }: { groups: RuneGroup[] }) {
           <header className="warren-skill-heading">
             <h2 id="rune-brief-title">{selectedRune.name}</h2>
             <div className="warren-skill-meta">
-              <Link href={`/circles/${selectedGroup.id}/`}>{selectedGroup.name}</Link>
+              <Link className="warren-circle-link" href={`/circles/${selectedGroup.id}/`}>
+                {selectedGroup.logo}
+                <span>{selectedGroup.name}</span>
+              </Link>
               <span className="warren-rune-status">{selectedRune.status}</span>
             </div>
           </header>
