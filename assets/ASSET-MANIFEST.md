@@ -376,8 +376,8 @@ The table gives the installed slot dimensions. Generate the images in the aspect
 - Style family · Painted fantasy scene
 - Aspect ratio · 16:9
 - Labels · None
-- Prompt · Paint a wooden sorting tray in the Circle of Conjuration’s Warren workshop. Center it so it fills about half the wide frame. An arcane violet thread guides one loose slip into a row of matching slips. Set an open folio beside the tray and light both with one off-frame gold lantern. Let the stone wall fade into plum-black shadow. Keep the scene wordless and unpeopled.
-- Alt text · Image placeholder for the Circle of Conjuration.
+- Prompt · Paint a wooden sorting tray in the Circle of Conjuration’s Warren workshop. Center it so it fills about half the wide frame. An arcane violet thread guides one loose slip into a row of matching slips. Light the tray with a brass lantern casting gold light onto the stone bench. Let the stone wall fade into plum-black shadow. Keep the scene wordless and unpeopled.
+- Alt text · A violet thread guides a loose blank slip toward a row of slips in a wood and brass sorting tray, lit by a lantern.
 - On-page caption · Conjuration collects and arranges supplied material.
 
 ### scenes/warren-hero

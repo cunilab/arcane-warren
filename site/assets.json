@@ -281,13 +281,13 @@
     "alt": "An open book with blank pages has a violet thread running to a wax seal on the right page."
   },
   "circles/conjuration": {
-    "path": "assets/images/circles/conjuration.svg",
+    "path": "assets/images/circles/conjuration.webp",
     "label": "Circle of Conjuration",
     "width": 1200,
     "height": 675,
-    "description": "Asset ID · circles/conjuration\nPage and position · /circles/ in the Conjuration card and /circles/conjuration/ beside “Typical results.”\nWhat it explains · Conjuration’s source lists, sorted entries, and formatted copies in site/content.json.\nStyle family · Painted fantasy scene\nAspect ratio · 16:9\nLabels · None\nPrompt · Paint a wooden sorting tray in the Circle of Conjuration’s Warren workshop. Center it so it fills about half the wide frame. An arcane violet thread guides one loose slip into a row of matching slips. Set an open folio beside the tray and light both with one off-frame gold lantern. Let the stone wall fade into plum-black shadow. Keep the scene wordless and unpeopled.",
+    "description": "Asset ID · circles/conjuration\nPage and position · /circles/ in the Conjuration card and /circles/conjuration/ beside “Typical results.”\nWhat it explains · Conjuration’s source lists, sorted entries, and formatted copies in site/content.json.\nStyle family · Painted fantasy scene\nAspect ratio · 16:9\nLabels · None\nPrompt · Paint a wooden sorting tray in the Circle of Conjuration’s Warren workshop. Center it so it fills about half the wide frame. An arcane violet thread guides one loose slip into a row of matching slips. Light the tray with a brass lantern casting gold light onto the stone bench. Let the stone wall fade into plum-black shadow. Keep the scene wordless and unpeopled.",
     "caption": "Conjuration collects and arranges supplied material.",
-    "alt": "Image placeholder for the Circle of Conjuration."
+    "alt": "A violet thread guides a loose blank slip toward a row of slips in a wood and brass sorting tray, lit by a lantern."
   },
   "diagrams/delver-anatomy": {
     "path": "assets/images/diagrams/delver-anatomy.svg",
