@@ -65,9 +65,11 @@ export function SceneHero({ id, title, summary }: { id: string; title: string; s
 }
 
 export function RoleHero({ id, title, description, children }: { id: string; title: string; description: string; children?: import('react').ReactNode }) {
-  const caption = readerCaption(id, getArt(id).caption);
+  const art = getArt(id);
+  const caption = readerCaption(id, art.caption);
+  const roleClass = art.width === art.height ? 'not-prose warren-role warren-role-logo' : 'not-prose warren-role';
   return (
-    <div className="not-prose warren-role">
+    <div className={roleClass}>
       <figure className="warren-art">
         <Artwork id={id} />
         {caption ? <figcaption>{caption}</figcaption> : null}

@@ -13,6 +13,15 @@
     "height": 400,
     "description": "Full logo or wordmark; transparent background preferred."
   },
+  "brand/lucerna": {
+    "path": "assets/images/brand/lucerna.svg",
+    "label": "Lucerna logo",
+    "width": 512,
+    "height": 512,
+    "description": "Lucerna's logo: a gold lantern with a violet flame, transparent background, 1:1 square.",
+    "alt": "A gold lantern with a violet flame and a soft violet glow.",
+    "caption": "Lucerna turns one approved goal into Quests with owners, then brings the evidence back for the Keeper to review."
+  },
   "characters/aldric": {
     "path": "assets/images/characters/aldric.svg",
     "label": "Aldric",

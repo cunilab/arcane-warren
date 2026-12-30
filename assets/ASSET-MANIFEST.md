@@ -8,6 +8,7 @@ To install artwork for a slot, run `python3 scripts/replace_asset.py scenes/warr
 | --- | ---: | --- |
 | `brand/mark` | 512 × 512 | Square logo mark / favicon; transparent background preferred. |
 | `brand/wordmark` | 1000 × 400 | Full logo or wordmark; transparent background preferred. |
+| `brand/lucerna` | 512 × 512 | Lucerna logo; gold lantern with a violet flame, transparent background, 1:1 square. |
 | `characters/aldric` | 900 × 1200 | Individual Aldric portrait; consistent character design. |
 | `characters/auren` | 900 × 1200 | Individual Auren portrait; consistent character design. |
 | `characters/cyra` | 900 × 1200 | Individual Cyra portrait; consistent character design. |

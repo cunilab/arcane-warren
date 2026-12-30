@@ -113,9 +113,10 @@ body {
 .warren-banner-copy p { max-width: 40rem; color: #f3edf7; text-shadow: 0 1px 8px #100d17; }
 .warren-role { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 7fr); gap: 1.25rem 1.5rem; align-items: center; margin-bottom: 1.5rem; }
 .warren-role .warren-zoom-open img { aspect-ratio: 3 / 4; object-fit: cover; }
+.warren-role-logo .warren-zoom-open img { aspect-ratio: 1 / 1; object-fit: contain; }
 .warren-role-copy p { margin: 0; }
 .warren-role-copy > p + p { margin-top: .85rem; }
-.warren-circle-logo { display: block; flex: none; object-fit: contain; }
+.warren-circle-logo, .warren-lucerna-logo { display: block; flex: none; object-fit: contain; }
 .warren-circle-heading { display: flex; align-items: center; gap: .5rem; }
 .warren-circle-link { display: inline-flex; align-items: center; gap: .35rem; }
 .warren-logo-meaning { display: flex; align-items: center; gap: 1rem; margin-block: 1rem; }

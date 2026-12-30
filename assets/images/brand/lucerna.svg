@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <title>Lucerna: a lantern whose violet flame guides the way</title>
+  <defs>
+    <linearGradient id="lucerna-gold" gradientUnits="userSpaceOnUse" x1="120" y1="40" x2="392" y2="472">
+      <stop offset="0" stop-color="#ebc56f"/>
+      <stop offset=".55" stop-color="#cc9a42"/>
+      <stop offset="1" stop-color="#a87428"/>
+    </linearGradient>
+    <radialGradient id="lucerna-glow">
+      <stop offset="0" stop-color="#d7a6ff" stop-opacity="1"/>
+      <stop offset=".35" stop-color="#a55cf0" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#8a3ee0" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="256" cy="282" r="128" fill="url(#lucerna-glow)"/>
+  <g fill="none" stroke="url(#lucerna-gold)" stroke-width="26" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M216 130 C216 74 296 74 296 130"/>
+    <path d="M138 202 L256 130 L374 202 Z"/>
+    <path d="M158 202 L176 366 H336 L354 202"/>
+    <path d="M176 366 L160 410 H352 L336 366"/>
+  </g>
+  <path fill="#c488ff" d="M256 190 C270 228 286 250 300 278 C308 310 286 342 256 352 C226 342 204 310 212 278 C226 250 242 228 256 190 Z"/>
+  <path fill="#fbf2ff" d="M256 242 C264 266 274 282 274 300 C274 318 266 332 256 338 C246 332 238 318 238 300 C238 282 248 266 256 242 Z"/>
+</svg>
